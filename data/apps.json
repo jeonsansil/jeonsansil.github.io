@@ -2,16 +2,22 @@
   {
     "slug": "ssulpuri",
     "name": "썰풀이",
-    "tagline": "소설 원고를 게시판용 HTML로 바꿔주는 무료 프로그램",
-    "status": "live",
+    "tagline": "웹소설 작성용 앱",
+    "status": "soon",
     "platforms": "Windows · Mac",
     "featured": true,
     "version": "1.0",
     "facts": "무료 · 인터넷 연결 없음 · 원고는 내 컴퓨터에만 저장",
-    "body": "소설 원고를 붙여 넣으면 커뮤니티 게시판에 바로 올릴 수 있는 HTML로 바꿔 줍니다.\n설치 없이 실행되고, 인터넷에 연결하지 않습니다.",
+    "body": "웹소설 작성에 최적화된 글쓰기 앱입니다.\n커뮤니티 게시판에 바로 올릴 수 있는 HTML로도 바꿔줘요!\n설치 없이 실행되고, 인터넷에 연결하지 않습니다.",
     "downloads": [
-      { "label": "Windows 다운로드", "url": "" },
-      { "label": "Mac 다운로드", "url": "" }
+      {
+        "label": "Windows 다운로드",
+        "url": ""
+      },
+      {
+        "label": "Mac 다운로드",
+        "url": ""
+      }
     ],
     "video": "",
     "screenshots": [],
@@ -19,7 +25,11 @@
     "warning": "서명 비용을 쓰지 않는 무료 앱이라 경고가 뜹니다. 인터넷 연결 코드가 없는 안전한 프로그램입니다.\nWindows: '추가 정보'를 누른 뒤 '실행'을 누르세요.\nMac: 앱을 우클릭한 뒤 '열기'를 누르세요.",
     "changelogTitle": "변경 이력",
     "changelog": [
-      { "version": "1.0", "date": "2026.11", "text": "첫 공개" }
+      {
+        "version": "1.0",
+        "date": "2026.11",
+        "text": "첫 공개"
+      }
     ],
     "donateText": "마음에 드셨다면",
     "donateButton": "후원하기"

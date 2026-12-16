@@ -53,5 +53,25 @@
     "changelog": [],
     "donateText": "",
     "donateButton": ""
+  },
+  {
+    "slug": "ddd",
+    "name": "https://jeonsansil.github.io/cadogancards/",
+    "tagline": "",
+    "status": "soon",
+    "platforms": "",
+    "featured": false,
+    "version": "",
+    "facts": "",
+    "body": "",
+    "downloads": [],
+    "video": "",
+    "screenshots": [],
+    "warningTitle": "실행할 때 경고가 뜨나요?",
+    "warning": "",
+    "changelogTitle": "변경 이력",
+    "changelog": [],
+    "donateText": "마음에 드셨다면",
+    "donateButton": "후원하기"
   }
 ]
